@@ -9,7 +9,7 @@ A starting point for Graftwork apps. Create a new repository from this template 
 - **Theme toggle:** in the header. Light, dark and high contrast follow the operating system until the user chooses.
 - **Sample page:** `app/page.tsx`, which uses every component. Its `ComponentShowcase` comes from `@graftwork/ui/showcase`, so new components appear when the package updates.
 - **Checks on every pull request:** lint (including `jsx-a11y` and the design-system rules), build, type-check, Playwright journeys with axe, and visual snapshots at 320, 768 and 1280px in every theme.
-- **Renovate:** extends the shared preset from the design system. Design-system releases arrive as one pull request, and minor and patch updates merge themselves when checks pass. On that pull request, a workflow refreshes the visual snapshots, because design-system visual changes are reviewed in the design-system repo. The refreshed images are attached to the run for anyone who wants to look.
+- **Renovate:** extends the shared preset from the design system. Design-system releases arrive as one pull request 3 days after they're published, and minor and patch updates merge themselves when checks pass. On that pull request, a workflow refreshes the visual snapshots, because design-system visual changes are reviewed in the design-system repo. The refreshed images are attached to the run for anyone who wants to look.
 - **Blocks:** whole page layouts (log-in pages, sidebars and so on) in `app/blocks/`, rebuilt from shadcn/ui's blocks with `@graftwork/ui`. Browse them at `/blocks`. See `BLOCKS.md`.
 - **`CLAUDE.md`:** the rules for building with the design system.
 
