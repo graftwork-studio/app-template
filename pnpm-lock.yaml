@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@graftwork/ui':
-        specifier: 2.16.0
-        version: 2.16.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(redux@5.0.1)
+        specifier: 2.17.0
+        version: 2.17.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(redux@5.0.1)
       '@internationalized/date':
         specifier: 3.12.4
         version: 3.12.4
@@ -382,11 +382,11 @@ packages:
   '@fontsource-variable/geist@5.3.1':
     resolution: {integrity: sha512-s87HOQJ5W0CjbcUleorSPFCZHs/P8i/a3Pl/OWU6U0LAKJAY01HuwVe2JRshu0agZCQnuf8SYDZDp0RuBWN38w==}
 
-  '@graftwork/tokens@2.16.0':
-    resolution: {integrity: sha512-1YnFPDaO5LnLHBL4V06MHp5saozsM4FkpYC/4sfu9LtlG2OrN3wmY1s6eyBdsvyJWNEk0IqccHsVH7C5VgQsYA==}
+  '@graftwork/tokens@2.17.0':
+    resolution: {integrity: sha512-GMIY7uMAHNK6iZOs8QRJsBue2QVTPUuN4uLl9E3RefYYOY3aqLajhrW6qYfdTIZmunnWfCDobAHXOnK5jFhm2A==}
 
-  '@graftwork/ui@2.16.0':
-    resolution: {integrity: sha512-YSzyJIreuhNzgGKpOsAMTfDwrTnK0cdclYAUMkN7Yn8xoP7M+uvPRUZQC5oHn6q8+YWy6sI47IXLLEee6K9eRQ==}
+  '@graftwork/ui@2.17.0':
+    resolution: {integrity: sha512-S6dZuxz2RefyB8a2fGNE/nmWk8I+YCuIHwjZoQAxzcoylUKEsCLBQnD6ac+Nsd4GJmGmm080F1Kk9cFA9unuDQ==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
@@ -1147,6 +1147,9 @@ packages:
 
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
+
+  country-flag-icons@1.6.20:
+    resolution: {integrity: sha512-py8JiEKzjhYw6HPJ0L7SxLgCYim36UPRTZX43/kqGueUCZLSvnrqAiwW8HtQibur7mdkFQUkjOgdK+o/9FBtaw==}
 
   cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
@@ -2465,17 +2468,18 @@ snapshots:
 
   '@fontsource-variable/geist@5.3.1': {}
 
-  '@graftwork/tokens@2.16.0': {}
+  '@graftwork/tokens@2.17.0': {}
 
-  '@graftwork/ui@2.16.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(redux@5.0.1)':
+  '@graftwork/ui@2.17.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(redux@5.0.1)':
     dependencies:
       '@fontsource-variable/geist': 5.3.1
       '@fontsource-variable/geist-mono': 5.3.1
-      '@graftwork/tokens': 2.16.0
+      '@graftwork/tokens': 2.17.0
       '@internationalized/date': 3.12.4
       '@tanstack/react-table': 9.3.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       class-variance-authority: 0.7.1
       cn: 0.5.2
+      country-flag-icons: 1.6.20
       embla-carousel-react: 8.6.0(react@19.3.1)
       input-otp: 1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       lucide-react: 1.91.0(@types/react@19.3.4)(react@19.3.1)
@@ -3150,6 +3154,8 @@ snapshots:
   concat-map@0.0.1: {}
 
   convert-source-map@2.0.0: {}
+
+  country-flag-icons@1.6.20: {}
 
   cross-spawn@7.0.6:
     dependencies:
