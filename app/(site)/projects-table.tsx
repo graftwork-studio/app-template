@@ -6,11 +6,9 @@ import {
   TableBody,
   TableCell,
   TableColumn,
-  type TableDensity,
   TableHeader,
   TableRow,
 } from "@graftwork/ui";
-import { useState } from "react";
 
 const projects = [
   { id: "1", name: "Atlas", owner: "Priya Shah", status: "Live", updated: "18 Nov 2026" },
@@ -20,19 +18,9 @@ const projects = [
 ];
 
 export function ProjectsTable() {
-  const [density, setDensity] = useState<TableDensity>("comfortable");
   return (
     <div className="flex flex-col gap-3">
-      <div>
-        <Button
-          variant="secondary"
-          size="sm"
-          onPress={() => setDensity(density === "comfortable" ? "compact" : "comfortable")}
-        >
-          {density === "comfortable" ? "Show compact rows" : "Show comfortable rows"}
-        </Button>
-      </div>
-      <Table aria-labelledby="all-projects" density={density}>
+      <Table aria-labelledby="all-projects">
         <TableHeader>
           <TableColumn isRowHeader>Project</TableColumn>
           <TableColumn>Owner</TableColumn>
