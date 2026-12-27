@@ -469,7 +469,7 @@ export function Invoice() {
         <Badge variant="warning">Pending</Badge>
       </CardHeader>
       <CardContent className="flex flex-col gap-3">
-        <Table aria-label="Invoice items" density="compact">
+        <Table aria-label="Invoice items">
           <TableHeader>
             <TableColumn isRowHeader>Item</TableColumn>
             <TableColumn className="text-right">Qty</TableColumn>

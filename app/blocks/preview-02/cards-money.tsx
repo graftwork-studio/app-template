@@ -439,7 +439,7 @@ export function RecentTransactions() {
         </Button>
       </CardHeader>
       <CardContent>
-        <Table aria-label="Recent transactions" density="compact">
+        <Table aria-label="Recent transactions">
           <TableHeader>
             <TableColumn isRowHeader>Merchant</TableColumn>
             <TableColumn className="text-right">Amount</TableColumn>

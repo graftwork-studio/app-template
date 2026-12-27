@@ -156,7 +156,7 @@ export function BlockGallery() {
                   waiting for.
                 </p>
                 {parkedOpen && shownParked.length > 0 ? (
-                  <Table aria-label="Parked blocks" density="compact">
+                  <Table aria-label="Parked blocks">
                     <TableHeader>
                       <TableColumn isRowHeader>Block</TableColumn>
                       <TableColumn>Category</TableColumn>
