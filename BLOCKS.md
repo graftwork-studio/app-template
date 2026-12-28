@@ -209,7 +209,7 @@ Blocks stay in the template. Something moves into `@graftwork/ui` only when it's
 
 **Promoted in `@graftwork/ui` 2.5.0:**
 
-- **AppShell** (with AppShellHeader and AppShellContent): the sidebar, sticky header with trigger and breadcrumb, and main area that repeated across the sidebar blocks. Every sidebar block uses it except `sidebar-16`, whose site header sits above the sidebar rather than inside the main area.
+- **AppShell** (with AppShellHeader and AppShellContent): the sidebar, sticky header with trigger and breadcrumb, and main area that repeated across the sidebar blocks. Every sidebar block uses it except `sidebar-16`, whose site header sits above the sidebar rather than inside the main area. It still uses AppShellContent, so its page margin matches the others. From tablet width up, leave AppShellContent's padding alone: the design system decides the page margin.
 - **AuthLayout**: the centred, muted and split page layouts that repeated across all ten log-in and sign-up blocks, which all use it.
 
 Both are in the Graftwork Design System Figma library.

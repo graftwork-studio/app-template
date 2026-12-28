@@ -1,6 +1,6 @@
 "use client";
 
-import { Breadcrumb, BreadcrumbItem, Separator, SidebarInset, SidebarProvider, SidebarTrigger } from "@graftwork/ui";
+import { AppShellContent, Breadcrumb, BreadcrumbItem, Separator, SidebarInset, SidebarProvider, SidebarTrigger } from "@graftwork/ui";
 import { AppSidebar } from "./app-sidebar";
 import { SearchForm } from "./search-form";
 
@@ -25,15 +25,15 @@ export default function Block() {
       <div className="flex flex-1">
         <AppSidebar />
         <SidebarInset>
-          <div className="flex flex-1 flex-col gap-4 p-4">
-          <h1 className="text-2xl leading-heading font-semibold">Data fetching</h1>
-          <div aria-hidden className="grid auto-rows-min gap-4 md:grid-cols-3">
-            <div className="aspect-video rounded-xl bg-surface-subtle" />
-            <div className="aspect-video rounded-xl bg-surface-subtle" />
-            <div className="aspect-video rounded-xl bg-surface-subtle" />
-          </div>
-          <div aria-hidden className="min-h-96 flex-1 rounded-xl bg-surface-subtle" />
-        </div>
+          <AppShellContent>
+            <h1 className="text-2xl leading-heading font-semibold">Data fetching</h1>
+            <div aria-hidden className="grid auto-rows-min gap-4 md:grid-cols-3">
+              <div className="aspect-video rounded-xl bg-surface-subtle" />
+              <div className="aspect-video rounded-xl bg-surface-subtle" />
+              <div className="aspect-video rounded-xl bg-surface-subtle" />
+            </div>
+            <div aria-hidden className="min-h-96 flex-1 rounded-xl bg-surface-subtle" />
+          </AppShellContent>
         </SidebarInset>
       </div>
     </SidebarProvider>

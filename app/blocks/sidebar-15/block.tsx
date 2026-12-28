@@ -18,7 +18,7 @@ export default function Block() {
           <BreadcrumbItem>Project management and task tracking</BreadcrumbItem>
         </Breadcrumb>
       </AppShellHeader>
-      <AppShellContent className="px-4 py-10">
+      <AppShellContent className="max-md:py-10">
         <h1 className="mx-auto w-full max-w-3xl text-2xl leading-heading font-semibold">
           Project management and task tracking
         </h1>
